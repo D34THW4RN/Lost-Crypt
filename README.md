@@ -4,6 +4,9 @@
 
 Recover hidden text through multiple encoding techniques with a simple interactive terminal interface.
 
+<img width="517" height="384" alt="image" src="https://github.com/user-attachments/assets/5b4d9a89-0118-47d2-9463-e32aa2b999d0" />
+
+
 ### 📊Features
 
 - XOR Encoding & Decoding
