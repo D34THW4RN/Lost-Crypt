@@ -29,7 +29,7 @@ Recover hidden text through multiple encoding techniques with a simple interacti
 ### 📜Usage
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/Lost-Crypto.git
+git clone https://github.com/D34THW4RN/Lost-Crypto.git
 cd Lost-Crypto
 python3 lost_crypto.py
 ```
