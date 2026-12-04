@@ -10,7 +10,7 @@ import os
 from typing import List, Optional, Tuple
 
 os.system("clear" if os.name == "posix" else "cls")
-os.system("title Back-Crypto")
+os.system("title Lost-Crypto")
 
 
 PURPLE = "\033[95m"
