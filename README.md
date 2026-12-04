@@ -4,7 +4,7 @@
 
 Recover hidden text through multiple encoding techniques with a simple interactive terminal interface.
 
-### Features
+### 📊Features
 
 - XOR Encoding & Decoding
 - ROT13 Encoding & Decoding
@@ -15,18 +15,18 @@ Recover hidden text through multiple encoding techniques with a simple interacti
 - Automatic Multi-Layer Decoding
 - Colored Terminal Interface
 
-### Supported Layers
+### 🤖Supported Layers
 
 - Base64
 - Binary
 - ROT13
 
-### Requirements
+### 🛠️Requirements
 
 - Python 3.8+
 - No external dependencies
 
-### Usage
+### 📜Usage
 
 ```bash
 git clone https://github.com/YOUR-USERNAME/Lost-Crypto.git
@@ -34,7 +34,7 @@ cd Lost-Crypto
 python3 lost_crypto.py
 ```
 
-### Disclaimer
+### 💎Disclaimer
 
 This project is intended for educational purposes and encoding analysis.
 
